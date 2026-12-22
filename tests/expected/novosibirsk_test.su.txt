@@ -1,0 +1,54 @@
+PASS type and enter
+PASS backspace joins
+PASS type inside
+PASS end delete left backspace
+PASS delete joins
+PASS set text
+PASS right by characters
+PASS utf8 backspace
+PASS wrap words
+PASS wrap long word
+PASS wrap empty
+PASS down in a paragraph
+PASS down to the next paragraph
+PASS up keeps the column
+PASS home of a wrapped line
+PASS end of a wrapped line
+PASS fodt font
+PASS fodt spaces
+PASS fodt empty paragraph
+PASS fodt load
+PASS fodt text
+PASS fodt family
+PASS fodt size
+PASS fodt bold
+PASS lo document
+PASS lo family
+PASS lo size
+PASS lo italic
+PASS txt load
+PASS align partial first paragraph
+PASS align second paragraph
+PASS alignment excludes next paragraph at column zero
+PASS undo paragraph alignment
+PASS redo paragraph alignment
+PASS right aligned wrapped line
+PASS aligned mouse hit testing
+PASS centered wrapped line
+PASS typing keeps alignment
+PASS new paragraph inherits alignment
+PASS center alignment saved
+PASS right alignment saved
+PASS aligned FODT reload
+PASS center alignment restored
+PASS right alignment restored
+PASS left aligns the current paragraph
+PASS backwards mouse drag copies partial lines
+PASS Delete removes exactly the mouse selection
+PASS undo restores a deleted selection
+PASS paste replaces selection and preserves Unicode and newlines
+PASS selection replacement undoes in one step
+
+--- stderr ---
+
+--- exit 0 ---
